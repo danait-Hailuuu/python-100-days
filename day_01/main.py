@@ -1,0 +1,8 @@
+# print("Hello"+" "+"world!")
+# print("Helloworld"+ input("what's your name?"))
+# name=len(input("what's your name?"))
+# print("the num of letter:"+ str(name))
+# name = input("What's your name? ")
+# print(f"The number of letters: {len(name)}")
+name = input("What's your name? ")
+print("The number of letters: " + str(len(name)))
